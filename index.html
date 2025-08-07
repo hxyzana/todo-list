@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="welcome-page" class="page active">
+    <div class="container">
+      <h1>Welcome to Your To-Do List 🐰💖</h1>
+      <p>Click start to begin organizing your day ✨</p>
+      <button id="startBtn">Start</button>
+    </div>
+  </div>
+
+
+  <div id="todo-page" class="page">
+    <div class="container">
+      <h1>My To-Do List 📝</h1>
+
+      <div class="input-section">
+        <div class="form">
+          <input type="text" id="todoInput" placeholder="Add your task...">
+          <button id="addBtn">Add</button>
+        </div>
+        <div class="filter-section">
+          <input type="date" id="dateInput">
+          <button id="filterBtn">Filter</button>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="todoTable"></tbody>
+      </table>
+      <button id="backBtn" class="back-button">← Back</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
